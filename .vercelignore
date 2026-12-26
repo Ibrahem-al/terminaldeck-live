@@ -1,0 +1,3 @@
+# The built demo is already committed under public/demo/; source files are not needed at build time.
+demo/
+README.md
