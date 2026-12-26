@@ -24,7 +24,7 @@ export const DEMO_FULL_PATH = './demo/index.html'
 
 /** Film and stills (produced into public/media; may be missing, so every consumer needs a fallback). */
 export const MEDIA = {
-  film: { mp4: './media/terminaldeck-film.mp4', webm: './media/terminaldeck-film.webm', mp4_720: './media/terminaldeck-film-720.mp4' },
+  film: { mp4: './media/terminaldeck-film.mp4', webm: './media/terminaldeck-film.webm' },
   teaser: { mp4: './media/teaser.mp4', webm: './media/teaser.webm' },
   filmLength: '1:20',
   /** Chapter starts in seconds: eight of the film's ten scenes (two-second bars at 120 BPM; see hype-video/src/scenes). */

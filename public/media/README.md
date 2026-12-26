@@ -5,7 +5,6 @@ Encoded 2026-09-30 from the Remotion masters in `hype-video/out/` (1920x1080 at 
 | File | Size | Duration | Streams |
 |---|---|---|---|
 | terminaldeck-film.mp4 | 23.9 MB | 80.0 s | H.264 High 1920x1080 60 fps, 2-pass ~2.2 Mb/s; AAC 160k |
-| terminaldeck-film-720.mp4 | 9.7 MB | 80.0 s | H.264 1280x720 30 fps, 2-pass ~850 kb/s; AAC 112k |
 | terminaldeck-film.webm | 21.4 MB | 80.0 s | VP9 1920x1080 60 fps, 2-pass ~2.0 Mb/s; Opus 128k |
 | terminaldeck-film-vertical.mp4 | 23.9 MB | 80.0 s | H.264 1080x1920 60 fps, 2-pass ~2.2 Mb/s; AAC 160k |
 | teaser.mp4 | 3.5 MB | 15.0 s | H.264 1920x1080 60 fps, muted, seamless loop |
