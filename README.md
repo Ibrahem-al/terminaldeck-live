@@ -91,7 +91,6 @@ The film and social image live in `public/media/` (served at `./media/`):
 | File | Used by |
 |---|---|
 | `terminaldeck-film.mp4`, `terminaldeck-film.webm`, `poster.jpg` | The hero's Film tab (it checks for the mp4 before showing the player) |
-| `terminaldeck-film-720.mp4` | Reserved for a lighter source; not wired up yet |
 | `teaser.mp4`, `teaser.webm` | Reserved for a short loop |
 | `og-image.png` (1200 × 630) | `og:image` and `twitter:image` in `index.html` |
 
